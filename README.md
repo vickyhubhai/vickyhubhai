@@ -162,6 +162,14 @@ A featured build from this profile.
 
 I build useful software and enjoy turning ambitious ideas into working products.
 
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vickyhubhai/vickyhubhai/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vickyhubhai/vickyhubhai/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/vickyhubhai/vickyhubhai/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
+</picture>
+
+###
+
 <a href="https://github.com/vickyhubhai"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
 
 <br/><br/>
