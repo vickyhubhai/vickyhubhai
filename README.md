@@ -177,3 +177,11 @@ I build useful software and enjoy turning ambitious ideas into working products.
 ***⭐ From [TerrorBhai](https://github.com/vickyhubhai) · built with code, AI & a little chaos 😈***
 
 </div>
+
+<!-- PULSE:START -->
+<div align="center">
+
+<sub>⚡ Auto-Pulse #2 · Exploring AI, automation & web systems · Last updated: `2026-12-15 06:46:04 UTC`</sub>
+
+</div>
+<!-- PULSE:END -->

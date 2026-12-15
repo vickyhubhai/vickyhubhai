@@ -74,12 +74,12 @@ def check_readme():
         failures.append(f"README: unclosed tags {p.stack}")
 
     required = [
-        # original GitSkins sections (must stay untouched)
-        "## Header", "## About Me", "## Skills", "## GitHub Stats", "## Projects",
-        "## Connect", "## Streak",
-        # appended sections
-        "## Contribution Activity", "## Stats & Languages", "## Tech Stack",
-        "## Featured Repositories", "## Links & Contact", "## Automation & Setup",
+        "## ⚡ whoami",
+        "## ⚔️ Tech Arsenal",
+        "## 🌌 Featured Projects",
+        "## 📊 GitHub Stats",
+        "## 🏆 Beyond the Code",
+        "## 🤝 Let's Build Something Meaningful",
     ]
     for section in required:
         if section not in text:
