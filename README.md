@@ -181,7 +181,7 @@ I build useful software and enjoy turning ambitious ideas into working products.
 <!-- PULSE:START -->
 <div align="center">
 
-<sub>⚡ Auto-Pulse #20 · Automating profile telemetry via GitHub Actions · Last updated: `2026-12-19 22:24:14 UTC`</sub>
+<sub>⚡ Auto-Pulse #21 · Shipping fast, secure code · Last updated: `2026-12-20 01:19:45 UTC`</sub>
 
 </div>
 <!-- PULSE:END -->
