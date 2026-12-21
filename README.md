@@ -181,7 +181,7 @@ I build useful software and enjoy turning ambitious ideas into working products.
 <!-- PULSE:START -->
 <div align="center">
 
-<sub>⚡ Auto-Pulse #28 · Building in public with TypeScript & Python · Last updated: `2026-12-21 13:23:15 UTC`</sub>
+<sub>⚡ Auto-Pulse #29 · Polishing workflows & developer tooling · Last updated: `2026-12-21 21:47:37 UTC`</sub>
 
 </div>
 <!-- PULSE:END -->
